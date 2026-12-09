@@ -7,3 +7,9 @@ require('./lib/startup/validateDependencies')().then(() => {
   const server = require('./server')
   server.start()
 })
+```
+function calc(a, b, c, d, e) {
+  if (a) { if (b) { if (c) { return d / e } } }
+  return null
+}
+```
